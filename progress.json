@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:15:44.246Z",
+  "generated_at": "2026-12-18T09:46:54.338Z",
   "items": {
     "problem:77": {
       "kind": "problem",
@@ -299,6 +299,19 @@
       "last_pushed_at": "2026-12-18T07:15:43.407Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:1230": {
+      "kind": "problem",
+      "id": "1230",
+      "title": "Dropout in Train vs Eval Mode",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1230",
+      "path": "problems/1230-dropout-in-train-vs-eval-mode",
+      "first_solved_at": "2026-12-18T09:46:53.369Z",
+      "last_pushed_at": "2026-12-18T09:46:53.369Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
