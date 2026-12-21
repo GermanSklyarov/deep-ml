@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**40** solved · 38 problems · 2 labs · 0 math · 0 intuition
+**41** solved · 39 problems · 2 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -36,6 +36,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-18 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-12-18 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2026-12-14 | [solution](problems/0018-implement-k-fold-cross-validation) |
+| [Implement Long Short-Term Memory (LSTM) Network](https://www.deep-ml.com/problems/59) | medium | 2026-12-21 | [solution](problems/0059-implement-long-short-term-memory-lstm-network) |
 | [Implement PReLU Forward and Backward Pass](https://www.deep-ml.com/problems/98) | medium | 2026-12-17 | [solution](problems/0098-implement-prelu-forward-and-backward-pass) |
 | [Implement Random Forest Feature Importance](https://www.deep-ml.com/problems/343) | medium | 2026-12-15 | [solution](problems/0343-implement-random-forest-feature-importance) |
 | [Implementing a Simple RNN](https://www.deep-ml.com/problems/54) | medium | 2026-12-21 | [solution](problems/0054-implementing-a-simple-rnn) |
