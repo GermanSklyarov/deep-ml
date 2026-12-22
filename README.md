@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**42** solved · 40 problems · 2 labs · 0 math · 0 intuition
+**43** solved · 41 problems · 2 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -52,6 +52,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-12-14 | [solution](problems/0020-decision-tree-learning) |
 | [Implement a Simple RNN with Backpropagation Through Time (BPTT)](https://www.deep-ml.com/problems/62) | hard | 2026-12-21 | [solution](problems/0062-implement-a-simple-rnn-with-backpropagation-through-time-bptt) |
 | [Implement AdaBoost Fit Method](https://www.deep-ml.com/problems/38) | hard | 2026-12-15 | [solution](problems/0038-implement-adaboost-fit-method) |
+| [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-22 | [solution](problems/0094-implement-multi-head-attention) |
 
 ## Labs
 
