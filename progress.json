@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:07:26.227Z",
+  "generated_at": "2026-12-22T11:33:38.080Z",
   "items": {
     "problem:77": {
       "kind": "problem",
@@ -572,6 +572,19 @@
       "last_pushed_at": "2026-12-22T11:07:25.311Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:88": {
+      "kind": "problem",
+      "id": "88",
+      "title": "GPT-2 Text Generation",
+      "difficulty": "hard",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/88",
+      "path": "problems/0088-gpt-2-text-generation",
+      "first_solved_at": "2026-12-22T11:33:37.234Z",
+      "last_pushed_at": "2026-12-22T11:33:37.234Z",
+      "language": "python",
+      "lines": 163
     }
   }
 }
