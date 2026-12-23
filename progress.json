@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:22:53.195Z",
+  "generated_at": "2026-12-23T07:43:52.026Z",
   "items": {
     "problem:77": {
       "kind": "problem",
@@ -611,6 +611,19 @@
       "last_pushed_at": "2026-12-23T07:22:52.466Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:1233": {
+      "kind": "problem",
+      "id": "1233",
+      "title": "Apply a 2D Convolution",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1233",
+      "path": "problems/1233-apply-a-2d-convolution",
+      "first_solved_at": "2026-12-23T07:43:51.361Z",
+      "last_pushed_at": "2026-12-23T07:43:51.361Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
