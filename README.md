@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**45** solved · 43 problems · 2 labs · 0 math · 0 intuition
+**46** solved · 44 problems · 2 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-12-20 | [solution](problems/1219-one-training-step) |
 | [Random Forest Fit from Scratch](https://www.deep-ml.com/problems/807) | medium | 2026-12-15 | [solution](problems/0807-random-forest-fit-from-scratch) |
 | [SGD with Momentum Step](https://www.deep-ml.com/problems/1235) | medium | 2026-12-18 | [solution](problems/1235-sgd-with-momentum-step) |
+| [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-12-23 | [solution](problems/0041-simple-convolutional-2d-layer) |
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-12-17 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-12-19 | [solution](problems/1225-two-layer-mlp-forward-pass) |
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-12-14 | [solution](problems/0020-decision-tree-learning) |
